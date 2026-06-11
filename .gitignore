@@ -1,0 +1,19 @@
+# Tooling — no forma parte del curso
+code/
+
+# POC legacy
+outputs/
+
+# Caché de fragmentos (intermedios, no parte del curso)
+C*/**/.cache/
+
+# macOS
+.DS_Store
+
+# Editor
+.idea/
+*.iml
+
+# Imágenes sueltas de lecciones (no son frames extraídos del video)
+C*/**/*.png
+C*/**/*.gif
