@@ -1,0 +1,21 @@
+C1/M2/README.md
+  s_46ed32b262ca7e::t_a84e9f847a6507 1-281
+C1/README.md
+  s_46ed32b262ca7e::t_a84e9f847a6507 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "fabbc20f03f267e719e3fae6bf93d7063f25a3ab",
+  "prompts": {},
+  "sessions": {
+    "s_46ed32b262ca7e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "077429e3-1880-463c-b5d8-f14b812859c1",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Gabriel Ichcanziho <gabriel.perezlanda@mercadolibre.com.mx>"
+    }
+  }
+}
